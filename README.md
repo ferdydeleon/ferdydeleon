@@ -8,7 +8,7 @@
 
 <img align="right" alt="Coding" width="380" src="https://githubusercontent.com">
 
-- 💻 **Full-Stack Software Engineer** with **7+ years** of hands-on experience in React.js, React Native, Node.js, and PHP (Laravel & CodeIgniter)
+- 💻 **Full-Stack Software Engineer** with **7+ years** of hands-on experience in React.js, Next.js, TypeScript, React Native, Node.js, and PHP (Laravel & CodeIgniter)
 - 🚀 Recently worked as a **Web Developer at León Gallery**, building their official website and a low-latency **real-time live auction system**
 - ⚡ Experienced in building **real-time architectures** using Socket.IO, financial/admin dashboards, e-commerce platforms, and inventory systems
 - 🌐 Portfolio: [ferdydeleon.github.io/ferdinand-portfolio](https://github.io)
@@ -20,7 +20,7 @@
 
 ### 🛠️ Skills & Tools
 
-**Frontend & Mobile:**
+**Frontend & Mobile:**<br>
 ![React](https://shields.io)
 ![React Native](https://shields.io)
 ![Next JS](https://shields.io)
@@ -29,7 +29,7 @@
 ![Material UI](https://shields.io)
 ![TailwindCSS](https://shields.io)
 
-**Backend & Real-Time:**
+**Backend & Real-Time:**<br>
 ![NodeJS](https://shields.io)
 ![Express.js](https://shields.io)
 ![Socket.io](https://shields.io)
@@ -37,7 +37,7 @@
 ![CodeIgniter](https://shields.io)
 ![PHP](https://shields.io)
 
-**Database & CMS:**
+**Database & CMS:**<br>
 ![MySQL](https://shields.io)
 ![Firebase](https://shields.io)
 ![WordPress](https://shields.io)
