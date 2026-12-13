@@ -6,9 +6,9 @@ I am a **Full-Stack Software Engineer** with **7+ years of hands-on experience**
 - ⚡ Specializing in **Real-Time Web Architectures**, **E-Commerce Solutions**, and **Full-Stack Web & Mobile Apps**.
 - 🌐 Check out my portfolio: **[ferdydeleon.github.io/ferdinand-portfolio](https://ferdydeleon.github.io/ferdinand-portfolio/)**
 - 📫 Reach me at: **deleonferdinand30@gmail.com**
-- **Mobile (Call/SMS):** 0927-263-8509
-- **WhatsApp:** [+63 927 263 8509](https://wa.me)
-- **Viber:** +63 927 263 8509
+- 📱 **Mobile (Call/SMS):** [0927-263-8509](tel:+639272638509)
+- 💬 **WhatsApp:** [+63 927 263 8509](https://wa.me)
+- 🟣 **Viber:** [+63 927 263 8509](viber://chat?number=%2B639272638509)
 
 ---
 
