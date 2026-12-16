@@ -1,6 +1,6 @@
 ### Hi there, I'm Ferdinand De Leon 👋
 
-I am a **Full-Stack Software Engineer** with **7+ years of hands-on experience** building scalable web and mobile applications, e-commerce platforms, and low-latency real-time systems. From enterprise portals at **Trend Micro** to live auction and bidding consoles at **León Gallery**, I focus on writing clean, reliable, and high-performing code.
+I am a **Full-Stack Software Engineer** with **7+ years of hands-on experience** building scalable web and mobile applications, e-commerce platforms, and low-latency real-time systems. From custom business platforms like **WOOP Print Inventory & Sales** to live auction and bidding consoles at **León Gallery**, I focus on writing clean, reliable, and high-performing code.
 
 - 🔭 Currently open to **Full-Stack / Frontend / Backend Engineering** roles and freelance projects.
 - ⚡ Specializing in **Real-Time Web Architectures**, **E-Commerce Solutions**, and **Full-Stack Web & Mobile Apps**.
@@ -15,8 +15,8 @@ I am a **Full-Stack Software Engineer** with **7+ years of hands-on experience**
 ### 🚀 Featured Projects & Highlights
 
 - **[León Gallery Live Auction System](https://leon-gallery.com)** — Designed and developed the official gallery website alongside a real-time live auction platform, including the auction declarator and low-latency client bidding consoles using *React, Material UI, and Socket.IO*.
+- **[WOOP Print Inventory & Sales Management System](https://woop-print-inventory-sales-gkizshl2c-ferdydeleons-projects.vercel.app/login)** — Engineered an integrated inventory and sales management web application to track stock levels, manage print orders, and monitor daily sales transactions using *TypeScript, React, and modern cloud databases*.
 - **Real-Time Gaming & Betting Platforms** — Engineered interactive, real-time front-end interfaces, bet/transaction monitoring systems, and admin approval workflows using *React.js, Socket.IO, and Material UI*.
-- **Enterprise Web Portals (Trend Micro)** — Built internal client/application data portals (*GridHub*) and approval monitoring systems using *Node.js* and *CodeIgniter (MVC)*.
 - **E-Commerce & Inventory Management Systems** — Developed custom online stores (*SupplementHub, TipidKaDito*) and integrated sales/inventory systems using *Laravel, PHP, MySQL, Tailwind CSS, and WordPress*.
 - **E-DTR Mobile Biometric App** — Built an Android QR-code attendance tracking system powered by *JavaScript and Node.js*.
 
